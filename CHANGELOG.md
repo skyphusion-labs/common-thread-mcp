@@ -2,6 +2,11 @@
 
 `@skyphusion/common-thread-mcp` publishes to npm on a `v*` tag push. Newest first.
 
+## v0.2.1
+
+- Update Vitest and its V8 coverage provider (#56).
+- Update the Node.js type definitions to 26.6.11 (#57).
+
 ## v0.2.0 -- 2026-12-02
 
 - **breaking:** `COMMON_THREAD_API_URL` is now required. The default `https://common-thread-backend.skyphusion.org` is removed because the hosted backend was retired 2026-11-09 and no longer resolves; the server exits at startup with an error naming the variable when it is unset. Docs say self-host only.
