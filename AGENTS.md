@@ -100,3 +100,7 @@ Find why before you bump again.
 Do not put a secret in a tracked file.
 Do not put a secret in a log.
 Do not put a secret in an issue.
+
+## Merging
+
+The required checks include `codeql-gate / gate`, which reads the CodeQL analysis of the exact commit being merged (the pull request merge commit, or the merge queue group commit).
